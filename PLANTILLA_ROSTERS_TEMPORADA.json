@@ -1,0 +1,281 @@
+{
+  "temporada": "I26",
+  "equipos": [
+    {
+      "equipo_temporada_id": "I26-A-001",
+      "nombre": "Kademy Basketball Kary",
+      "grupo": "A",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-A-002",
+      "nombre": "Col Latino Ale",
+      "grupo": "A",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-A-003",
+      "nombre": "*Rinc Acad WildCats Mix Axel",
+      "grupo": "A",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-A-004",
+      "nombre": "Acad Shrek Jmz",
+      "grupo": "A",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-A-005",
+      "nombre": "Col  Frances Hidalgo Karlita",
+      "grupo": "A",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-B-021",
+      "nombre": "Kademy Basketball Kary",
+      "grupo": "B",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-B-022",
+      "nombre": "Col Entorno Azul Mix Marco",
+      "grupo": "B",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-B-023",
+      "nombre": "Col Tepeyac Icsel",
+      "grupo": "B",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-B-024",
+      "nombre": "Acad Tiny Trunks Mix Edwin",
+      "grupo": "B",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-B-025",
+      "nombre": "Acad RedBulls Mix Diego",
+      "grupo": "B",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-C-041",
+      "nombre": "Kademy Basketball Mike",
+      "grupo": "C",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-C-042",
+      "nombre": "Acad Bears Mix Charly",
+      "grupo": "C",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-C-043",
+      "nombre": "*Rinc Acad WildCats Rodolfo",
+      "grupo": "C",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-C-044",
+      "nombre": "Ducks Arturo",
+      "grupo": "C",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-C-045",
+      "nombre": "Acad RedBulls Mix Jerry B",
+      "grupo": "C",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-C-046",
+      "nombre": "¨Col Entorno Vde 15 Mike",
+      "grupo": "C",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-E-081",
+      "nombre": "Acad RedBulls Jerry",
+      "grupo": "E",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-E-082",
+      "nombre": "Acad Bears Charly",
+      "grupo": "E",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-E-083",
+      "nombre": "Sec Marista Pacheco",
+      "grupo": "E",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-E-084",
+      "nombre": "Acad Lycans Toño",
+      "grupo": "E",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-E-085",
+      "nombre": "Col Encino Paco",
+      "grupo": "E",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-E-086",
+      "nombre": "Acad Shrek Jmz",
+      "grupo": "E",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-101",
+      "nombre": "¨Col Entorno Bco Sec Mike",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-102",
+      "nombre": "Acad RedBulls Jerry B",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-103",
+      "nombre": "Acad Tiny Trunks Edwin",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-104",
+      "nombre": "*Rinc Acad WildCats Rodolfo",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-105",
+      "nombre": "Acad Leones Froylan B",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-106",
+      "nombre": "Sec Marista Pacheco INV",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-107",
+      "nombre": "Acad RedBulls Jerry INV B",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-F-108",
+      "nombre": "Acad Tiny Trunks 12 Edwin INV",
+      "grupo": "F",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-121",
+      "nombre": "Sec Marista Pacheco",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-122",
+      "nombre": "Acad Bears Charly",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-123",
+      "nombre": "Col Encino Kevin",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-124",
+      "nombre": "Esc Eddi Rafa",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-125",
+      "nombre": "Kademy Basketball Mike",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-126",
+      "nombre": "Acad Mavericks Vic",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-127",
+      "nombre": "Sec. Tec. 22",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-128",
+      "nombre": "Acad Bears 10 Charly INV",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-G-129",
+      "nombre": "Col Bosques Falcons Arturo INV",
+      "grupo": "G",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-H-141",
+      "nombre": "Sec Marista Pacheco",
+      "grupo": "H",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-H-142",
+      "nombre": "Acad RedBulls Jerry B",
+      "grupo": "H",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-H-143",
+      "nombre": "Acad Tiny Trunks Edwin",
+      "grupo": "H",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-I-161",
+      "nombre": "Acad Gorilas Raul",
+      "grupo": "I",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-I-162",
+      "nombre": "Col Terra Nova Alma",
+      "grupo": "I",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-I-163",
+      "nombre": "Acad Bears 10 Charly",
+      "grupo": "I",
+      "jugadores": []
+    },
+    {
+      "equipo_temporada_id": "I26-I-164",
+      "nombre": "Col Bosques Falcons Arturo",
+      "grupo": "I",
+      "jugadores": []
+    }
+  ]
+}
